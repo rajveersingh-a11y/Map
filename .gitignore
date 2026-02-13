@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node.js
+node_modules/
+dist/
+.eslintcache
+
+# Excel/Data
+*.xlsx
+*.xls
+!sample_grid_data_3phase.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
